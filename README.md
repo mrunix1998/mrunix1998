@@ -17,23 +17,21 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/mrunix1998" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" height="55" />
-</a>
-
-<a href="https://de.linkedin.com/in/mrunix1998" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="55" />
-</a>
-
-<a href="https://t.me/mrunix1998" target="_blank">
-  <img src="https://cdn.simpleicons.org/telegram/26A5E4" height="55" />
-</a>
-
-<a href="https://www.instagram.com/mohammad331saleh" target="_blank">
-  <img src="https://skillicons.dev/icons?i=instagram" height="55" />
-</a>
-
+  <a href="https://github.com/mrunix1998" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="55"/>
+  </a>
+  &nbsp;
+  <a href="https://de.linkedin.com/in/mrunix1998" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="55"/>
+  </a>
+  &nbsp;
+  <a href="https://t.me/mrunix1998" target="_blank">
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4" height="55"/>
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/mohammad331saleh" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" height="55"/>
+  </a>
 </p>
 
 ---
@@ -65,163 +63,88 @@ mindset:
 
 ---
 
-## 🛠️ DevOps Arsenal
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624"/>
-<img src="https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=4EAA25"/>
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB"/>
-<img src="https://img.shields.io/badge/Django-0D1117?style=for-the-badge&logo=django&logoColor=44B78B"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=326CE5"/>
-<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED"/>
-<img src="https://img.shields.io/badge/Helm-0D1117?style=for-the-badge&logo=helm&logoColor=0F1689"/>
-<img src="https://img.shields.io/badge/ArgoCD-0D1117?style=for-the-badge&logo=argo&logoColor=EF7B4D"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/GitLab_CI-0D1117?style=for-the-badge&logo=gitlab&logoColor=FC6D26"/>
-<img src="https://img.shields.io/badge/Jenkins-0D1117?style=for-the-badge&logo=jenkins&logoColor=D24939"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF"/>
-<img src="https://img.shields.io/badge/Azure_DevOps-0D1117?style=for-the-badge&logo=azuredevops&logoColor=0078D7"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Terraform-0D1117?style=for-the-badge&logo=terraform&logoColor=844FBA"/>
-<img src="https://img.shields.io/badge/Ansible-0D1117?style=for-the-badge&logo=ansible&logoColor=EE0000"/>
-<img src="https://img.shields.io/badge/OpenStack-0D1117?style=for-the-badge&logo=openstack&logoColor=ED1944"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Prometheus-0D1117?style=for-the-badge&logo=prometheus&logoColor=E6522C"/>
-<img src="https://img.shields.io/badge/Grafana-0D1117?style=for-the-badge&logo=grafana&logoColor=F46800"/>
-<img src="https://img.shields.io/badge/ELK_Stack-0D1117?style=for-the-badge&logo=elastic&logoColor=00BFB3"/>
-<img src="https://img.shields.io/badge/OpenTelemetry-0D1117?style=for-the-badge&logo=opentelemetry&logoColor=white"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
-<img src="https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=DC382D"/>
-<img src="https://img.shields.io/badge/Apache_Kafka-0D1117?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-
-</p>
-
----
-
-## ☁️ Cloud Platforms
-<p align="center">
-
-<a href="https://aws.amazon.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=aws" height="65" />
-</a>
-
-<a href="https://azure.microsoft.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=azure" height="65" />
-</a>
-
-<a href="https://cloud.google.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=gcp" height="65" />
-</a>
-
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img
-    width="520"
-    src="https://github-readme-streak-stats.herokuapp.com?user=mrunix1998&theme=tokyonight&hide_border=true&background=0D1117&stroke=36BEB6&ring=36BEB6&fire=36BEB6&currStreakLabel=36BEB6&sideLabels=36BEB6&dates=ffffff"
-  />
-</p>
-
----
-
 ## ⚡ Skill Matrix
 
-<div align="center">
-
-### 🚀 Platform & Cloud
-
-![Kubernetes](https://img.shields.io/badge/Kubernetes-95%25-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-95%25-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![OpenStack](https://img.shields.io/badge/OpenStack-90%25-ED1944?style=for-the-badge&logo=openstack&logoColor=white)
-![AWS/Azure/GCP](https://img.shields.io/badge/Cloud-80%25-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Helm/ArgoCD](https://img.shields.io/badge/Helm_&_ArgoCD-85%25-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-
----
-
-### 🔥 CI/CD & Automation
-
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-95%25-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-90%25-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-80%25-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-90%25-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-90%25-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-
----
-
-### 📈 Monitoring & Observability
-
-![Prometheus](https://img.shields.io/badge/Prometheus-90%25-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-90%25-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![ELK Stack](https://img.shields.io/badge/ELK_Stack-80%25-005571?style=for-the-badge&logo=elastic&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-80%25-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
-![Alertmanager](https://img.shields.io/badge/Alertmanager-85%25-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-
----
-
-### 🧠 Systems & Backend
-
-![Linux](https://img.shields.io/badge/Linux-95%25-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-90%25-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-80%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-70%25-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL_&_Redis](https://img.shields.io/badge/PostgreSQL_&_Redis-85%25-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-</div>
+| Domain | Tools & Technologies |
+| :--- | :--- |
+| **Platform & Containers** | ![Kubernetes, Docker, Helm](https://skillicons.dev/icons?i=kubernetes,docker,helm&theme=dark) <br> `Kubernetes` `Docker` `Helm` `Argo CD` |
+| **Cloud Infrastructure** | ![AWS, Azure, Google Cloud, OpenStack](https://skillicons.dev/icons?i=aws,azure,gcp,openstack&theme=dark) <br> `AWS` `Azure` `GCP` `OpenStack` |
+| **CI/CD & Delivery** | ![GitLab, Jenkins, GitHub Actions](https://skillicons.dev/icons?i=gitlab,jenkins,githubactions&theme=dark) <br> `GitLab CI` `Jenkins` `GitHub Actions` `Azure DevOps` |
+| **Infrastructure as Code** | ![Terraform, Ansible](https://skillicons.dev/icons?i=terraform,ansible&theme=dark) <br> `Terraform` `Ansible` |
+| **Observability** | ![Prometheus, Grafana, Elasticsearch](https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch&theme=dark) <br> `Prometheus` `Grafana` `ELK Stack` `OpenTelemetry` `Alertmanager` |
+| **Data & Messaging** | ![PostgreSQL, MySQL, Redis, Kafka](https://skillicons.dev/icons?i=postgres,mysql,redis,kafka&theme=dark) <br> `PostgreSQL` `MySQL` `Redis` `Apache Kafka` |
+| **Systems & Backend** | ![Linux, Bash, Python, Django](https://skillicons.dev/icons?i=linux,bash,python,django&theme=dark) <br> `Linux` `Bash` `Python` `Django` |
 
 ---
 
 ## 🏗️ Systems I Like To Build
 
-```text
-┌─────────────────────────────────────────────────────┐
-│                                                     │
-│   Code  →  CI/CD  →  Containers  →  Kubernetes      │
-│     ↓        ↓          ↓              ↓            │
-│   Git   →  Tests  →   Images    →   GitOps          │
-│                                      ↓              │
-│                              Monitor + Alert        │
-│                                                     │
-└─────────────────────────────────────────────────────┘
+The kind of delivery and operations workflow I like to build: automated, observable and recoverable.
+
+```mermaid
+flowchart TD
+    A[Git commit] --> B[CI build and tests]
+    B --> C{Quality gate}
+
+    C -->|Pass| D[Container registry]
+    C -->|Fail| E[Fix and retest]
+    E --> A
+
+    D --> F[GitOps deployment]
+    F --> G[Kubernetes workloads]
+    G --> H[Metrics, logs and traces]
+    H --> I[Alerts and incident response]
+    I -->|Feedback| A
+
+    classDef delivery fill:#174c49,stroke:#36BEB6,color:#ffffff
+    classDef check fill:#493924,stroke:#d9a85b,color:#ffffff
+    classDef ops fill:#263954,stroke:#7297ce,color:#ffffff
+
+    class A,B,D,F,G delivery
+    class C,E check
+    class H,I ops
 ```
+
+*Conceptual reference architecture, not a live production system.*
 
 ---
 
 ## 🎯 DevOps Principles
 
 ```bash
+# my engineering playbook
+
 $ automate --everything
-$ monitor --what-matters
-$ deploy --small --often
-$ recover --fast
-$ improve --continuously
+$ monitor  --what-matters
+$ deploy   --small --often
+$ recover  --safely
+$ improve  --continuously
 ```
+
+> A good platform makes the right thing easy: ship changes, understand failures, and recover with confidence.
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/mrunix1998">
+    <img
+      width="520"
+      alt="GitHub contribution streak"
+      src="https://streak-stats.demolab.com?user=mrunix1998&theme=transparent&hide_border=true&ring=36BEB6&fire=36BEB6&currStreakLabel=36BEB6"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mrunix1998?tab=repositories">
+    <b>Explore my repositories →</b>
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <b>
-    “Reliable systems are built through automation, observability, and continuous improvement.”
-  </b>
-</p>
-
-<p align="center">
-  Made with ❤️ by Mohammadhossein Salehinejad
+  <b>Build with intent. Automate the repeatable. Keep systems reliable.</b>
 </p>
