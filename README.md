@@ -1,288 +1,351 @@
-<!-- GitHub-native adaptation of the original V3 Engineering Workspace; no Pages or HTML application. -->
-<div align="center">
+# MR.UNIX / Engineering Workspace
 
-# Mohammadhossein Salehinejad
+**Mohammadhossein Salehinejad** · DevOps & Platform Engineer
 
-**DevOps Engineer · Kubernetes · CI/CD · Cloud-Native Infrastructure**
+I build the infrastructure behind software: delivery pipelines, Kubernetes platforms and the monitoring that tells us when things go wrong.
 
-Germany · Open to nationwide relocation · M.Sc. Digital Business Management (ongoing)
+`GERMANY` · `OPEN TO RELOCATION` · `M.SC. DIGITAL BUSINESS MANAGEMENT`
 
-[![Lebenslauf Deutsch (PDF)](assets/cv-de.png)](cv/Lebenslauf_DE.pdf?raw=true) &nbsp; [![Resume English (PDF)](assets/cv-en.png)](cv/Resume_EN.pdf?raw=true)
+[**🇩🇪 Lebenslauf · PDF**](cv/Lebenslauf_DE.pdf) · [**🇬🇧 Resume · PDF**](cv/Resume_EN.pdf) · [**LinkedIn ↗**](https://de.linkedin.com/in/mrunix1998)
 
-**[Overview](#production-footprint) · [Experience](#experience) · [Engineering Lab](#engineering-lab) · [Toolkit](#toolkit) · [Education](#education--projects) · [Contact](#kurzprofil-für-recruiter-in-deutschland)**
-
-<img src="assets/dashboard.png" width="100%" alt="Original V3 Engineering Workspace: green and white dashboard, production footprint, support scope, career timeline and recruiter desk" />
-
-<sub>Original dashboard design, embedded unchanged. The visual controls in this image are illustrative; use the actual navigation and PDF links above.</sub>
-
-**[Lebenslauf DE (PDF)](cv/Lebenslauf_DE.pdf?raw=true) · [Resume EN (PDF)](cv/Resume_EN.pdf?raw=true) · [LinkedIn](https://de.linkedin.com/in/mrunix1998) · [Repositories](https://github.com/mrunix1998?tab=repositories)**
-
-</div>
-
-I build cloud-native platforms and make software delivery repeatable. From Kubernetes and CI/CD to monitoring and distributed tracing, I care about what happens **after** the deployment.
-
-## Production footprint
-
-| ~18M | ~300 | ~700 | ~20 |
-| :---: | :---: | :---: | :---: |
-| Vista platform users | APIs directly supported | Agents directly supported | Zibal bank integrations |
-
-<sub>Approximate historical résumé figures. The Vista platform comprised around 500 APIs and 1,200 agents in total. These are not live metrics.</sub>
-
-## Experience
-
-| Organization | Role | Period |
-| :-- | :-- | :-- |
-| Quality Hotel Hof, Germany | Reception & IT Support (part-time) | Jul 2026 – present |
-| Vista Samaneh Asa, Iran | Senior DevOps Engineer | Jul 2023 – Dec 2025 |
-| Zibal Co., Iran | DevOps Engineer | Sep 2022 – Jun 2023 |
-| Mahsan Co., Iran | DevOps Engineer | Feb 2021 – Sep 2022 |
-| MTYN Co., Iran | DevOps Engineer | Apr 2020 – Feb 2021 |
-
-<details open>
-<summary><strong>Vista / Operating a microservices platform at scale</strong></summary>
-
-- Supported around 300 APIs and 700 agents directly within a larger microservices platform serving around 18 million users.
-- Developed end-to-end Azure DevOps CI/CD pipelines and standardized deployment processes.
-- Operated Kafka and Redis; implemented monitoring and distributed tracing with Prometheus, VictoriaMetrics and OpenTelemetry.
-- Supported SLA-oriented incident handling, structured alerting and a highly available Sentry cluster.
-
-`Azure DevOps` `Microservices` `Kafka` `Redis` `Prometheus` `VictoriaMetrics` `OpenTelemetry` `Sentry`
-
-</details>
-
-<details>
-<summary><strong>Zibal / Payment infrastructure and container migration</strong></summary>
-
-- Built Jenkins and Ansible CI/CD pipelines for Python backend and JavaScript frontend applications.
-- Containerized and migrated a monolithic application into a Docker-based environment.
-- Designed and built payment-platform infrastructure with approximately 20 bank integrations.
-- Implemented monitoring and alerting with Prometheus, Alertmanager, PromQL and Mattermost; handled production incidents.
-
-`Jenkins` `Ansible` `Docker` `Python` `JavaScript` `Prometheus` `Alertmanager`
-
-</details>
-
-<details>
-<summary><strong>Mahsan / Automation and internal developer tooling</strong></summary>
-
-- Automated Jira, Confluence and Jenkins installation and configuration with Bash and Python.
-- Developed modular CLI tools and script-based provisioning to standardize server and operational processes.
-- Created technical documentation and supported onboarding.
-
-`Bash` `Python` `Jira` `Confluence` `Jenkins` `CLI`
-
-</details>
-
-<details>
-<summary><strong>MTYN / Kubernetes, CI/CD and monitoring</strong></summary>
-
-- Built and operated a Kubernetes cluster for Java backend and Angular frontend applications.
-- Implemented self-hosted GitLab CI/CD and supported container migration.
-- Set up Prometheus and Grafana monitoring; developed a Django tool for SMS notifications.
-
-`Kubernetes` `GitLab CI` `Java` `Angular` `Prometheus` `Grafana` `Django`
-
-</details>
-
-<details>
-<summary><strong>Quality Hotel Hof / IT support in Germany</strong></summary>
-
-- Assist with Protel hotel-management software troubleshooting and IT application questions.
-- Handle approximately 20 digital bookings and inquiries per shift through Protel and cloud-based Outlook.
-- Maintain operational data using Excel and Word.
-
-`Protel` `Outlook` `Excel` `Word` `Application support`
-
-</details>
-
-## Engineering lab
-
-A visual demonstration of delivery and incident handling, with an expandable troubleshooting challenge. All telemetry is simulated.
-
-<img src="assets/lab.png" width="100%" alt="Interactive lab demonstrating a blocked release, synthetic incident metrics and simulated Kubernetes terminal" />
-
-<sub>Original screenshot of the interactive local V3 lab. The terminal and simulation controls in the screenshot do not execute in GitHub; the animated example and expandable incident challenge below are the native README alternatives.</sub>
-
-<p align="center"><img src="assets/pipeline.gif" alt="Animated example of a simulated CI/CD pipeline" width="100%" /></p>
-
-<details>
-<summary><strong>Try an incident: regression test failed</strong></summary>
-
-A container builds successfully but a regression test fails. What should happen next?
-
-<details>
-<summary>Deploy anyway</summary>
-
-A failed quality gate should normally block a release. Introducing a known risk to production is not the default.
-
-</details>
-
-<details>
-<summary>Stop, inspect logs, fix and re-run</summary>
-
-Preserve the running version, investigate the failure and verify the pipeline before deploying again.
-
-</details>
-</details>
-
-<details>
-<summary><strong>Delivery architecture / reference design</strong></summary>
-
-```mermaid
-flowchart LR
-    A[Git commit] --> B[CI build]
-    B --> C{Tests pass?}
-    C -->|No| D[Stop and fix]
-    D --> A
-    C -->|Yes| E[Container registry]
-    E --> F[GitOps]
-    F --> G[Kubernetes]
-    G --> H[Metrics / logs / traces]
-    H --> I[Alerts and feedback]
-    I --> A
-```
-
-Conceptual architecture, not a reconstruction of an employer system. The original lab used synthetic telemetry and a mock shell; this README displays its visual demonstration.
-
-</details>
-
-## Toolkit
-
-My stack is organized by what each technology helps me do, rather than self-assigned skill percentages.
-
-| Discipline | Technologies |
-| :-- | :-- |
-| Platform & containers | Kubernetes (EKS, AKS, GKE), Docker, Helm, Argo CD |
-| CI/CD & automation | Azure DevOps, GitLab CI, Jenkins, GitHub Actions |
-| Cloud & infrastructure | AWS, Azure, GCP, OpenStack, Terraform (modules, remote state), Ansible, CloudFormation (basic) |
-| Observability | Prometheus, Grafana, ELK Stack, Loki, Promtail, VictoriaMetrics, OpenTelemetry, Jaeger, Alertmanager, Sentry |
-| Data & messaging | PostgreSQL, MySQL, MongoDB, Redis, Apache Kafka |
-| Systems & networking | Linux administration, Bash, Python, networking, high availability |
-| Identity & security | Keycloak, Active Directory, IAM, secrets management, SSL/TLS |
-| Storage & platform tools | Ceph, MinIO, Nexus, JFrog Artifactory, n8n, Make, Qdrant, Metabase, self-hosted Jupyter Notebook |
-| Application development | Python, Django, C#, .NET Framework 4.x, .NET 6/7/8, REST APIs, Angular, JavaScript, HTML5, CSS, Bootstrap |
-| Engineering & collaboration | CI/CD design, microservices, containerization, technical standards, architecture guidelines, mentoring, stakeholder management |
-| Business process management | BPMN 2.0, Signavio, Celonis, Make, process modeling, analysis & optimization |
-
-<details>
-<summary><strong>Visual stack / the toolbox</strong></summary>
-
-**Platform and cloud**
-
-<img alt="Linux, Kubernetes, Docker, Helm, AWS, Azure, Google Cloud, Terraform, Ansible" src="https://skillicons.dev/icons?i=linux,kubernetes,docker,aws,azure,gcp,terraform,ansible&amp;perline=8" />
-
-**Delivery and development**
-
-<img alt="Git, GitHub, GitLab, Jenkins, Bash, Python, Django, Angular, JavaScript, HTML, CSS, .NET" src="https://skillicons.dev/icons?i=git,github,gitlab,jenkins,bash,py,django,angular,js,html,css,dotnet&amp;perline=6" />
-
-**Observability and data**
-
-<img alt="Prometheus, Grafana, Elasticsearch, PostgreSQL, MySQL, MongoDB, Redis, Kafka" src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,postgres,mysql,mongodb,redis,kafka&amp;perline=8" />
-
-</details>
-
-## Education & projects
-
-**M.Sc. Digital Business Management** · Hochschule Hof, Germany · Since Oct 2025
-
-<details open>
-<summary><strong>F.EE / AI training & compliance review (WS 2026/27)</strong></summary>
-
-Contributing to a structured review of an internal AI training concept against EU AI Act and data protection requirements. Reviewing documentation, identifying improvements and coordinating team tasks using Trello and Microsoft Teams. Ongoing university practice project; not a legal certification.
-
-</details>
-
-<details>
-<summary><strong>BPMN&O / AI assistant for process digitalization (WS 2025/26)</strong></summary>
-
-Contributed to an AI assistant project supporting business-process digitalization, with a focus on business model, pricing and marketing strategy in the Market & Sales team.
-
-</details>
-
-**M.Sc. Computer Engineering** · Iran University of Science & Technology · Oct 2021 – Sep 2024 · ZAB-evaluated
-
-**B.Sc. Computer Engineering** · Qom University · Oct 2017 – Sep 2021 · recognized as equivalent (ZAB)
-
-<details>
-<summary><strong>Further training & languages</strong></summary>
-
-| Training | Period |
-| :-- | :-- |
-| LPIC-1 training, Laitec Akademie | Jun–Sep 2018 |
-| LPIC-2 training, Arjang Akademie | Feb–Jul 2019 |
-| Kubernetes online training, Kubedemy.io | May–Sep 2020 |
-| OpenStack fundamentals, Anisa Akademie | Jun–Aug 2021 |
-
-Training is listed separately from confirmed certification status. Kubernetes exam status is not stated as a completed certification.
-
-German C1 · English B2 · Persian native (as stated in my résumé).
-
-</details>
-
-## About me, as configuration
-
-```yaml
-name: Mohammadhossein Salehinejad
-role: DevOps Engineer
-location: Germany
-focus:
-  - Kubernetes & cloud-native infrastructure
-  - CI/CD & infrastructure automation
-  - Observability & reliability
-currently_learning:
-  - Python and Django
-  - Advanced platform engineering
-principles:
-  - automate everything repeatable
-  - monitor what matters
-  - deploy small, deploy often
-  - recover fast
-  - improve continuously
-```
-
-## Design archive
-
-<details>
-<summary><strong>Original dark DevOps dashboard (V1)</strong></summary>
-
-<img src="assets/first-dashboard.png" alt="Original dark DevOps control center" width="100%" />
-
-</details>
-
-<details>
-<summary><strong>Original portfolio design (V2)</strong></summary>
-
-<img src="assets/v2-dashboard.png" alt="Original V2 portfolio design preview" width="100%" />
-
-</details>
-
-## GitHub activity
-
-[Repositories](https://github.com/mrunix1998?tab=repositories) · [Contribution overview](https://github.com/mrunix1998)
-
-<details>
-<summary>Optional contribution streak card</summary>
-
-<p align="center"><img alt="GitHub contribution streak from a third-party service" src="https://streak-stats.demolab.com/?user=mrunix1998&amp;theme=default&amp;hide_border=true&amp;background=F5F8F3&amp;stroke=277B5D&amp;ring=277B5D&amp;fire=277B5D" width="480" /></p>
-
-The card is provided by an external service. Public contribution activity does not represent confidential employer work.
-
-</details>
-
-## Kurzprofil für Recruiter in Deutschland
-
-DevOps Engineer mit praktischer Erfahrung im Betrieb cloud-nativer Plattformen, in der Automatisierung von CI/CD-Pipelines sowie im Monitoring und Incident Management. Derzeit studiere ich Digital Business Management (M.Sc.) an der Hochschule Hof. Mein Hintergrund verbindet Computer Engineering, DevOps und digitale Geschäftsprozesse. Ich bin bundesweit umzugsbereit.
-
-**[Lebenslauf DE (PDF)](cv/Lebenslauf_DE.pdf) · [Resume EN (PDF)](cv/Resume_EN.pdf) · [LinkedIn](https://de.linkedin.com/in/mrunix1998) · [XING](https://www.xing.com/profile/Mohammadhossein_Salehinejad)**
-
-<details>
-<summary>Other ways to connect</summary>
-
-[GitHub](https://github.com/mrunix1998) · [Telegram](https://t.me/mrunix1998) · [Instagram](https://www.instagram.com/mohammad331saleh)
-
-</details>
+| [Overview](#overview) | [Experience](#experience) | [Stack](#technology-stack) | [Lab](#engineering-lab) | [Projects](#education-and-projects) | [Recruiter](#recruiter-desk) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 01 | 02 | 03 | 04 | 05 | 06 |
 
 ---
 
-<p align="center"><code>$ echo "Reliable systems. Small releases. Fewer surprises."</code></p>
+## Overview
+
+#### Production footprint
+
+| **~18M** | **~300** | **~700** | **~20** |
+| :---: | :---: | :---: | :---: |
+| Platform users | APIs directly supported | Agents directly supported | Bank integrations |
+| Vista | Vista | Vista | Zibal |
+
+*Approximate figures from my professional experience. The Vista platform served around 18 million users; the direct support figures describe my own scope within that platform, not the entire system.*
+
+| Engineering focus | What I bring |
+| :--- | :--- |
+| **Platform engineering** | Kubernetes, container orchestration and infrastructure automation |
+| **Delivery engineering** | Repeatable CI/CD pipelines and standardized deployments |
+| **Production reliability** | Monitoring, distributed tracing, alerting and incident response |
+| **Business perspective** | Connecting technical decisions with operational and business requirements |
+
+> [!NOTE]
+> **For recruiters:** start with [Experience](#experience) or download my [German CV](cv/Lebenslauf_DE.pdf) / [English CV](cv/Resume_EN.pdf). For a technical discussion, try the [Incident Challenge](#incident-challenge).
+
+[Back to workspace](#mrunix--engineering-workspace)
+
+---
+
+## Experience
+
+| Period | Role / Company | Focus |
+| :--- | :--- | :--- |
+| Jul 2026 – present | [Quality Hotel Hof](#quality-hotel-hof) · Reception & IT Support, part-time | Application support |
+| Jul 2023 – Dec 2025 | [Vista Samaneh Asa](#vista-samaneh-asa) · Senior DevOps Engineer | Microservices & reliability |
+| Sep 2022 – Jun 2023 | [Zibal](#zibal) · DevOps Engineer | Payment infrastructure |
+| Feb 2021 – Sep 2022 | [Mahsan](#mahsan) · DevOps Engineer | Automation & tooling |
+| Apr 2020 – Feb 2021 | [MTYN](#mtyn) · DevOps Engineer | Kubernetes & CI/CD |
+
+### Vista Samaneh Asa
+
+**Senior DevOps Engineer** · Iran · Jul 2023 – Dec 2025
+
+**Scale:** ~500 APIs and ~1,200 agents across the platform; direct support for ~300 APIs and ~700 agents.
+
+- Developed and automated end-to-end Azure DevOps pipelines and standardized deployment processes.
+- Operated Kafka and Redis; implemented monitoring and distributed tracing with Prometheus, VictoriaMetrics and OpenTelemetry.
+- Supported SLA-oriented incident handling, structured alerting and a highly available Sentry cluster.
+
+`Azure DevOps` `Kafka` `Redis` `Prometheus` `VictoriaMetrics` `OpenTelemetry` `Sentry`
+
+### Zibal
+
+**DevOps Engineer** · Iran · Sep 2022 – Jun 2023
+
+Designed and built payment-platform infrastructure with approximately 20 bank integrations. Automated Jenkins and Ansible pipelines for Python and JavaScript applications, migrated a monolith into a Docker-based environment, and implemented monitoring and production alerting.
+
+`Jenkins` `Ansible` `Docker` `Prometheus` `PromQL` `Alertmanager` `Mattermost`
+
+### Mahsan
+
+**DevOps Engineer** · Iran · Feb 2021 – Sep 2022
+
+Automated Jira, Confluence and Jenkins installation and configuration with Bash and Python. Developed modular CLI tools and provisioning scripts, wrote technical documentation and supported new team members during onboarding.
+
+`Linux` `Bash` `Python` `Jira` `Confluence` `Jenkins`
+
+### MTYN
+
+**DevOps Engineer** · Iran · Apr 2020 – Feb 2021
+
+Built and operated a Kubernetes cluster for Java and Angular applications, implemented self-hosted GitLab CI/CD, supported container migration and built monitoring with Prometheus and Grafana. Developed a Django tool for SMS notifications.
+
+`Kubernetes` `GitLab CI` `Prometheus` `Grafana` `Django` `Angular`
+
+### Quality Hotel Hof
+
+**Reception & IT Support (part-time)** · Germany · Jul 2026 – present
+
+Support Protel troubleshooting and IT application questions, process digital bookings and inquiries using Protel and Outlook, and prepare operational data in Excel and Word.
+
+[Return to career index](#experience) · [Explore technical stack](#technology-stack)
+
+---
+
+## Technology Stack
+
+Choose an area: [Platform](#platform-and-cloud) · [Delivery](#delivery-and-automation) · [Reliability](#observability-and-reliability) · [Data](#data-and-security) · [Development](#development-and-business)
+
+### Platform and Cloud
+
+| Area | Technologies |
+| :--- | :--- |
+| Orchestration | `Kubernetes` `EKS` `AKS` `GKE` `Docker` `Helm` `Argo CD` |
+| Cloud | `AWS` `Microsoft Azure` `Google Cloud` `OpenStack` |
+| Systems | `Linux` `Networking` `High Availability` |
+| Storage | `Ceph` `MinIO` |
+
+### Delivery and Automation
+
+| Area | Technologies |
+| :--- | :--- |
+| CI/CD | `GitLab CI` `Jenkins` `GitHub Actions` `Azure DevOps` |
+| IaC | `Terraform` (modules, remote state) · `Ansible` · `CloudFormation` (basic) |
+| Scripting | `Bash` `Python` |
+| Artifacts | `Nexus` `JFrog Artifactory` |
+
+### Observability and Reliability
+
+| Signals | Technologies |
+| :--- | :--- |
+| Metrics | `Prometheus` `VictoriaMetrics` `Grafana` `PromQL` |
+| Logs | `ELK` `Loki` `Promtail` |
+| Traces | `OpenTelemetry` `Jaeger` |
+| Alerts & errors | `Alertmanager` `Sentry` |
+
+### Data and Security
+
+| Area | Technologies |
+| :--- | :--- |
+| Data stores | `PostgreSQL` `MySQL` `MongoDB` `Redis` |
+| Messaging | `Apache Kafka` |
+| Identity | `Keycloak` `Active Directory` `IAM` |
+| Security practices | `Secrets Management` `SSL/TLS` |
+
+### Development and Business
+
+| Area | Technologies |
+| :--- | :--- |
+| Application development | `C#` `.NET Framework 4.x` `.NET 6/7/8` `REST APIs` `Django` |
+| Web | `Angular` `JavaScript` `HTML5` `CSS` `Bootstrap` |
+| Workflow & analytics | `n8n` `Make` `Qdrant` `Metabase` `Jupyter` |
+| Process management | `BPMN 2.0` `Signavio` `Celonis` |
+| Collaboration | Architecture guidelines, technical standards, mentoring, stakeholder management |
+
+*Tools listed reflect experience, training or familiarity; they are not self-assigned proficiency percentages or claims of certification.*
+
+[Return to workspace](#mrunix--engineering-workspace)
+
+---
+
+## Engineering Lab
+
+**A small, native GitHub playground.** Choose a route, inspect an architecture or work through a production incident. Everything below is an illustrative engineering example, not a live system or a reproduction of confidential employer infrastructure.
+
+| [Architecture](#reference-architecture) | [Pipeline](#delivery-pipeline) | [Incident game](#incident-challenge) | [Runbook](#terminal-runbook) |
+| :---: | :---: | :---: | :---: |
+| System map | Release gates | Choose a response | Copy commands |
+
+### Reference Architecture
+
+```mermaid
+flowchart TD
+    DEV[Developer] --> GIT[Git repository]
+    GIT --> CI[CI pipeline]
+    CI --> CHECK{Quality gates pass?}
+    CHECK -->|No| FIX[Fix and retest]
+    FIX --> GIT
+    CHECK -->|Yes| REG[Container registry]
+    REG --> CD[GitOps delivery]
+    CD --> K8S
+    subgraph K8S [Kubernetes workload]
+        IN[Ingress] --> SVC[API services]
+        SVC --> WORK[Workers]
+    end
+    SVC --> DATA[(Data store)]
+    SVC --> QUEUE[Event stream]
+    WORK --> QUEUE
+    SVC --> TEL[Telemetry]
+    WORK --> TEL
+    TEL --> OBS[Metrics / logs / traces]
+    OBS --> ALERT[Alerting and incident response]
+    ALERT --> DEV
+```
+
+**Design rationale:** separate build and deployment, keep infrastructure declarative, and connect telemetry to a response process. The exact design would depend on service requirements and the failure modes of the workload.
+
+### Delivery Pipeline
+
+```mermaid
+flowchart LR
+    A[Commit] --> B[Build]
+    B --> C[Test]
+    C --> D{Gate}
+    D -->|Pass| E[Publish]
+    E --> F[Deploy]
+    F --> G[Verify]
+    D -->|Fail| H[Stop]
+    G -->|Unhealthy| I[Rollback]
+    G -->|Healthy| J[Release]
+    classDef good fill:#d1fae5,stroke:#059669,color:#064e3b
+    classDef bad fill:#ffe4e6,stroke:#e11d48,color:#881337
+    class J good
+    class H,I bad
+```
+
+**Explore the failure path:** [A test fails before deployment](#failed-quality-gate) · [A release becomes unhealthy](#incident-challenge)
+
+### Failed Quality Gate
+
+`OUTCOME: RELEASE BLOCKED`
+
+Preserve the running version. Inspect the failed test, correct the regression, rerun the pipeline and proceed only after the required gates pass.
+
+[Back to pipeline](#delivery-pipeline) · [Try the production incident](#incident-challenge)
+
+### Incident Challenge
+
+`SIMULATION / INC-001` · `SEVERITY: HIGH` · `ENVIRONMENT: DEMO`
+
+A deployment has completed, but the new application version is unhealthy. Some requests return HTTP 5xx and pods repeatedly restart. The previous version was stable.
+
+| Signal | Baseline | Incident |
+| :--- | ---: | ---: |
+| HTTP 5xx | 0.2% | 12% |
+| P95 latency | 180 ms | 1,450 ms |
+| Ready replicas | 6/6 | 3/6 |
+
+*All incident numbers are fictional and used only to illustrate troubleshooting.*
+
+**Your move:**
+
+| Decision | Open outcome |
+| :--- | :--- |
+| Add more replicas immediately | [Scale now](#scale-now) |
+| Inspect rollout status, events and logs | [Inspect the release](#inspect-the-release) |
+| Ignore the alert and continue deployment | [Continue deployment](#continue-deployment) |
+
+### Scale Now
+
+`OUTCOME: INCONCLUSIVE`
+
+Scaling may help capacity pressure, but a crash loop or bad release can simply create more unhealthy pods. First check whether CPU/memory saturation, failed probes or application errors explain the symptoms.
+
+[Inspect the release](#inspect-the-release) · [Restart challenge](#incident-challenge)
+
+### Continue Deployment
+
+`OUTCOME: RISK INCREASED`
+
+Continuing without investigating can expose more traffic to the unhealthy version. Stop the rollout or limit exposure according to the deployment strategy and incident procedure.
+
+[Inspect the release](#inspect-the-release) · [Restart challenge](#incident-challenge)
+
+### Inspect the Release
+
+`OUTCOME: DIAGNOSIS STARTED`
+
+Check rollout status, recent events, container logs and health probes. In this example, assume the new version is confirmed as the cause and rollback is safe (including database/schema compatibility).
+
+What next? [Restore service](#restore-service) · [Restart challenge](#incident-challenge)
+
+### Restore Service
+
+`OUTCOME: RECOVERY PATH`
+
+Stop further exposure, restore the known-good version through the authorized delivery process, verify error rate, latency and replica readiness, then capture the root cause and improve the release checks. In a GitOps-managed environment, reconcile the rollback with the desired state in Git.
+
+[Play again](#incident-challenge) · [Open the runbook](#terminal-runbook) · [Back to lab](#engineering-lab)
+
+### Terminal Runbook
+
+Read-only examples for a hypothetical Kubernetes deployment named `api` in namespace `demo`. GitHub renders these as copyable code blocks; commands are not executed here.
+
+```bash
+# 01 / Inspect workload and recent rollout
+kubectl -n demo get deployments,pods
+kubectl -n demo rollout status deployment/api
+kubectl -n demo describe deployment api
+```
+
+```bash
+# 02 / Inspect events and application logs
+kubectl -n demo get events --sort-by=.lastTimestamp
+kubectl -n demo logs deployment/api --all-containers=true --tail=100
+```
+
+```promql
+# 03 / Example HTTP 5xx ratio (metric names vary by application)
+100 * sum(rate(http_requests_total{status=~"5.."}[5m]))
+/ sum(rate(http_requests_total[5m]))
+```
+
+**Engineering rule:** observe before changing production; verify after recovery.
+
+[Back to lab](#engineering-lab) · [Back to workspace](#mrunix--engineering-workspace)
+
+---
+
+## Education and Projects
+
+| Degree | Institution | Period |
+| :--- | :--- | :--- |
+| M.Sc. Digital Business Management | Hochschule Hof, Germany | Oct 2025 – present |
+| M.Sc. Computer Engineering | Iran University of Science & Technology | Oct 2021 – Sep 2024 |
+| B.Sc. Computer Engineering | Qom University | Oct 2017 – Sep 2021 |
+
+### Applied projects
+
+| Project | Contribution |
+| :--- | :--- |
+| **F.EE · AI training & compliance** | Reviewed an internal AI training concept against EU AI Act and data protection requirements; identified improvements and coordinated tasks with Trello and Teams. Ongoing, WS 2026/27. |
+| **BPMN&O · AI for process digitalization** | Contributed to an AI assistant project, including business model, pricing and marketing strategy within the market and sales team. WS 2025/26. |
+
+### Professional development
+
+| Training | Period |
+| :--- | :--- |
+| LPIC-1 course · Laitec | 2018 |
+| LPIC-2 course · Arjang | 2019 |
+| Kubernetes online training · Kubedemy | 2020 |
+| OpenStack fundamentals · Anisa | 2021 |
+
+---
+
+## Recruiter Desk
+
+**DevOps Engineer mit Erfahrung im Betrieb cloud-nativer Plattformen, in der Automatisierung von CI/CD-Prozessen und im Monitoring verteilter Systeme.** Aktuell studiere ich Digital Business Management an der Hochschule Hof. Ich verbinde technische Erfahrung mit einem Verständnis für Geschäftsprozesse und betriebliche Anforderungen. Innerhalb Deutschlands bin ich umzugsbereit.
+
+| Document | Language | Open / download |
+| :--- | :--- | :--- |
+| Lebenslauf | Deutsch | [**PDF öffnen ↗**](cv/Lebenslauf_DE.pdf) |
+| Resume | English | [**Open PDF ↗**](cv/Resume_EN.pdf) |
+
+The PDFs open in GitHub's file viewer, where they can be downloaded. Public versions omit private contact details; please reach me via LinkedIn.
+
+| Language | Level (self-reported) |
+| :--- | :--- |
+| German | C1 |
+| English | B2 |
+| Persian | Native |
+
+[**LinkedIn**](https://de.linkedin.com/in/mrunix1998) · [**GitHub repositories**](https://github.com/mrunix1998?tab=repositories) · [**XING**](https://www.xing.com/profile/Mohammadhossein_Salehinejad) · [Telegram](https://t.me/mrunix1998) · [Instagram](https://www.instagram.com/mohammad331saleh)
+
+---
+
+`AUTOMATE THE REPEATABLE` · `MONITOR WHAT MATTERS` · `RECOVER SAFELY`
+
+[↑ Return to workspace](#mrunix--engineering-workspace)
