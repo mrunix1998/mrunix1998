@@ -109,7 +109,7 @@ Professional certifications and verified digital badges reflecting my commitment
 
 <p align="center">
   <a href="https://www.credly.com/badges/3c171994-3588-40dc-acea-d5fc2cc3e69f/public_url">
-    <img src="images/badges/credly-badge.png" width="150" alt="Verified Credly Digital Badge"/>
+    <img src="images/professional-scrum-maste.png" width="150" alt="Verified Credly Digital Badge"/>
   </a>
 </p>
 
