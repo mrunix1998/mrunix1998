@@ -1,3 +1,4 @@
+
 <p align="center">
   <a href="#profile-systems">
     <img src="images/header-motion.gif" width="920" alt="MR.UNIX — animated cloud-native infrastructure network"/>
@@ -19,9 +20,15 @@
 </p>
 
 <p align="center">
-  <a href="#profile-connect"><b>🌐 Connect With Me</b></a> &nbsp;·&nbsp; <a href="#profile-about"><b>🚀 About Me</b></a> &nbsp;·&nbsp; <a href="#profile-skills"><b>⚡ Skill Matrix</b></a>
+  <a href="#profile-connect"><b>🌐 Connect With Me</b></a> &nbsp;·&nbsp;
+  <a href="#profile-about"><b>🚀 About Me</b></a> &nbsp;·&nbsp;
+  <a href="#profile-skills"><b>⚡ Skill Matrix</b></a>
   <br/>
-  <a href="#profile-systems"><b>🏗️ Systems I Like To Build</b></a> &nbsp;·&nbsp; <a href="#profile-principles"><b>🎯 DevOps Principles</b></a> &nbsp;·&nbsp; <a href="#profile-stats"><b>📊 GitHub Stats</b></a>
+  <a href="#profile-certifications"><b>🏅 Certifications</b></a> &nbsp;·&nbsp;
+  <a href="#profile-systems"><b>🏗️ Systems I Like To Build</b></a>
+  <br/>
+  <a href="#profile-principles"><b>🎯 DevOps Principles</b></a> &nbsp;·&nbsp;
+  <a href="#profile-stats"><b>📊 GitHub Stats</b></a>
 </p>
 
 <a name="profile-connect"></a>
@@ -93,6 +100,24 @@ mindset:
 | **Observability** | ![Prometheus, Grafana, Elasticsearch](https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch&theme=dark) <br> `Prometheus` `Grafana` `ELK Stack` `OpenTelemetry` `Alertmanager` |
 | **Data & Messaging** | ![PostgreSQL, MySQL, Redis, Kafka](https://skillicons.dev/icons?i=postgres,mysql,redis,kafka&theme=dark) <br> `PostgreSQL` `MySQL` `Redis` `Apache Kafka` |
 | **Systems & Backend** | ![Linux, Bash, Python, Django](https://skillicons.dev/icons?i=linux,bash,python,django&theme=dark) <br> `Linux` `Bash` `Python` `Django` |
+
+<a name="profile-certifications"></a>
+
+## 🏅 Certifications & Digital Badges
+
+Professional certifications and verified digital badges reflecting my commitment to continuous learning and technical development.
+
+<p align="center">
+  <a href="https://www.credly.com/badges/3c171994-3588-40dc-acea-d5fc2cc3e69f/public_url">
+    <img src="images/badges/credly-badge.png" width="150" alt="Verified Credly Digital Badge"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/3c171994-3588-40dc-acea-d5fc2cc3e69f/public_url">
+    <kbd><b>✓ Verify Credential on Credly →</b></kbd>
+  </a>
+</p>
 
 <a name="profile-systems"></a>
 
